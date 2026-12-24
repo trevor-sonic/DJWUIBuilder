@@ -10,7 +10,7 @@ import DJWCommon
 import DJWBuilderNS
 import DJWBindableNS
 
-public extension Builder{
+public extension DJWBuilder{
     class BButton:UIViewBuilder{
         
         private let button: DBindable.Button
